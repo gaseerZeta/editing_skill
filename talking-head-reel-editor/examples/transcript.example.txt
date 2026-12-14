@@ -1,0 +1,4 @@
+With these AI tools you can edit your own videos.
+They do it with code, not with an editing app.
+Two tools do most of the work: FFmpeg and Whisper.
+When I hold my hand like this (claude - bring light in hand) a light appears, and all of that comes from skills.

@@ -1,0 +1,5 @@
+# name=ffmpeg -af chain (mono). Compare with scripts/voice_eval.py
+rnn_100=pan=mono|c0=0.5*c0+0.5*c1,highpass=f=80,arnndn=m=models/rnnoise/std.rnnn
+rnn_92=pan=mono|c0=0.5*c0+0.5*c1,highpass=f=80,arnndn=m=models/rnnoise/std.rnnn:mix=0.92
+rnn_75=pan=mono|c0=0.5*c0+0.5*c1,highpass=f=80,arnndn=m=models/rnnoise/std.rnnn:mix=0.75
+fft_only=pan=mono|c0=0.5*c0+0.5*c1,highpass=f=80,afftdn=nr=14:nf=-46:tn=0

@@ -1,0 +1,36 @@
+{
+ "segments": [
+  [0.0, 3.4],
+  [3.7, 7.9],
+  [8.3, 11.02],
+  [11.2, 13.6],
+  [14.1, 19.4]
+ ],
+ "order": [4, 0, 1, 2, 3],
+ "cues": {
+  "tools": 0.9,
+  "l2": 3.8,
+  "code": 5.6,
+  "ffmpeg": 9.4,
+  "whisper": 11.3,
+  "palmOn": 15.2,
+  "palmOff": 17.0,
+  "coldOpenTitle": 18.1
+ },
+ "handTracks": {
+  "palm": {"s": 15.0, "e": 17.3, "near": [960, 1000]},
+  "point1": {"s": 9.2, "e": 10.3, "near": [900, 800]}
+ },
+ "captions": [
+  {"s": 0.1, "e": 1.6, "text": "With these *AI tools*"},
+  {"s": 1.6, "e": 3.3, "text": "you can *edit* your own videos"},
+  {"s": 3.8, "e": 5.6, "text": "They do it with *code*,"},
+  {"s": 5.6, "e": 7.8, "text": "not with an editing app"},
+  {"s": 8.4, "e": 9.4, "text": "Two tools do most of the work:"},
+  {"s": 9.4, "e": 10.9, "text": "*FFmpeg*"},
+  {"s": 11.3, "e": 12.4, "text": "and *Whisper*"},
+  {"s": 14.2, "e": 15.9, "text": "When I hold my hand *like this*"},
+  {"s": 15.9, "e": 17.4, "text": "a *light* appears,"},
+  {"s": 17.4, "e": 19.3, "text": "all of that comes from *skills*"}
+ ]
+}

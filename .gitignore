@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+node_modules/
+out/
+.venv/
+# generated from a recording: never commit footage, voice, mattes or the transcript-bearing edit data
+*.mp4
+*.mov
+*.wav
+*.webp
+edit.json
+plan.json
+models/
