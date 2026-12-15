@@ -3,13 +3,14 @@
 Skills that let an AI coding agent (Claude Code, and other agents that read `SKILL.md` folders)
 edit video with code instead of an editing app.
 
-This repo is a collection. One skill is here today; **more skills like it are on the way**.
+This repo is a collection, and **more skills are on the way**.
 
 ## Skills in this repo
 
 | Directory | What it does |
 |---|---|
 | [`talking-head-reel-editor/`](talking-head-reel-editor/) | Turns a raw to-camera recording into a publish-ready 9:16 Reel / Short: cold-open hook, typography around the speaker, gesture-triggered graphics from hand tracking, synced captions, synthesized sound design, closing call-to-action page |
+| [`anime-style-reel/`](anime-style-reel/) | A style for any talking-head video: painted titles, glass panels, brush-stroke wipes, speed lines, sparkles, graphics behind the head, tight cuts. Short guide plus a ready-made Remotion kit. Install it the same way, by copying the folder into `.claude/skills/` |
 
 ## talking-head-reel-editor
 
