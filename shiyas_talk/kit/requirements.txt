@@ -1,0 +1,11 @@
+# Python 3.12. The versions the reference reel was made with.
+torch==2.15.0
+torchaudio==2.11.1
+transformers==5.27.1
+mediapipe==1.4.0
+onnxruntime==1.32.0
+opencv-contrib-python==5.1.0.95
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+pillow==13.0.0

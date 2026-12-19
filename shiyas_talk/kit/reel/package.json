@@ -1,0 +1,1 @@
+{"name":"gold-3d-reel","private":true,"version":"1.0.0","dependencies":{"@react-three/fiber":"^9.8.2","@remotion/cli":"^4.0.550","@remotion/noise":"^4.0.550","@remotion/three":"^4.0.550","@types/react":"^19.3.4","@types/three":"^0.187.0","react":"^19.3.1","react-dom":"^19.3.1","remotion":"^4.0.550","three":"^0.170.0","typescript":"^7.0.2"}}
